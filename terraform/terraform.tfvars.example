@@ -1,0 +1,27 @@
+# Exemplo de arquivo de variáveis Terraform
+# Copie este arquivo para terraform.tfvars e preencha com seus valores
+
+project_id    = "seu-project-id"
+region        = "us-central1"
+environment   = "production"
+alert_email   = "seu-email@exemplo.com"
+
+# Filtro para logs exportados (apenas erros por padrão)
+log_filter    = "severity>=ERROR"
+
+# Configurações do Uptime Check
+uptime_check_host             = "example.com"
+uptime_check_path             = "/health"
+uptime_check_port             = 80
+uptime_check_use_ssl          = true
+uptime_check_validate_ssl     = true
+uptime_check_expected_content = "ok"
+
+# Thresholds para alertas
+latency_threshold_ms = 1000
+error_rate_threshold = 10
+
+# ID do serviço para SLO (opcional)
+# Formato: projects/PROJECT_ID/services/SERVICE_ID
+service_id = ""
+
